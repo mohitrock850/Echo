@@ -1,0 +1,2 @@
+[console_scripts]
+echo = main:main

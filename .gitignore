@@ -1,0 +1,15 @@
+# Environments
+venv/
+.env
+
+# Logs and Databases
+logs/
+data/
+
+# Machine Learning Models
+models/
+
+# Python Cache and Build Artifacts
+__pycache__/
+*.pyc
+*.egg-info/git status
